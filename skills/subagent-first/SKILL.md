@@ -2,25 +2,53 @@
 name: subagent-first
 slug: subagent-first
 displayName: AI助手老不回你话·重活全派子代理的作业纪律
-version: 1.1.0
-description: "AI 助手不是不够聪明，是被重活占住了：你让它整理 40 个文件，它一头扎进去十几分钟不抬头——你想问进度、想补需求、想改方向，只能干等。这套作业纪律解决的就是这件事：凡是预计要跑多轮的活（多文件/长研究/批量/长搜索），一律派给后台子代理并行执行，主代理只保留四个动作——拆解、派活、汇总、对话，永远保留随时回你话的能力。我们自己在多智能体团队里天天跑，踩过的 12 个坑全部写进正文：子代理自报成功却发现产出是空的、context 没写全导致跑偏返工、两个子代理并行写同一文件互相覆盖、把需要用户拍板的活派给问不了人的子代理、跨会话长任务错用子代理导致某天悄悄停掉……① 决策树四问判定轻重（一轮工具调用能做完吗/需要用户拍板吗/要活过本次会话吗/能拆成互不依赖的块吗）② 派活四要素（goal / context 必须自包含——子代理看不到你和用户的对话 / output_schema / 验收方式）③ 五步流程：拆解→派活→并行调度→验收→收口 ④ 验收清单：存在性/合规性/真实性/完整性四组逐项打勾，并随机抽一处回一手来源核对 ⑤ 6 种委派模式 + 12 条反模式。配套 scripts/delegation_planner.py：纯标准库零依赖，喂一份任务清单（轮数/文件数/是否研究/是否批量/是否需拍板/是否不可逆/是否跨会话），直接输出「该派子代理 / 自己做 / 转定时任务」+ 并行分组建议 + 主代理必做清单。正文按平台无关的作业纪律写，并附常见平台工具名对照表；Hermes 的字段名/并发上限/后台语义另附一页实况对齐，其他平台按对照表映射即可。触发词：子代理、委派、delegate、任务编排、多智能体、并行执行、上下文管理、主代理被占住、AI不回话、等太久、插话卡住、批量处理、长研究、fork-join、fan-out。"
+version: 1.2.2
+description: AI 助手不是不够聪明，是被重活占住了：你让它整理 40 个文件，它一头扎进去十几分钟不抬头——你想问进度、想补需求、想改方向，只能干等。这套作业纪律解决的就是这件事：凡是预计要跑多轮的活（多文件/长研究/批量/长搜索），一律派给后台子代理并行执行，主代理只保留四个动作——拆解、派活、汇总、对话，永远保留随时回你话的能力。我们自己在多智能体团队里天天跑，踩过的 12 个坑全部写进正文：子代理自报成功却发现产出是空的、context 没写全导致跑偏返工、两个子代理并行写同一文件互相覆盖、把需要用户拍板的活派给问不了人的子代理、跨会话长任务错用子代理导致某天悄悄停掉……① 决策树四问判定轻重（一轮工具调用能做完吗/需要用户拍板吗/要活过本次会话吗/能拆成互不依赖的块吗）② 派活四要素（goal / context 必须自包含——子代理看不到你和用户的对话 / output_schema / 验收方式）③ 五步流程：拆解→派活→并行调度→验收→收口 ④ 验收清单：存在性/合规性/真实性/完整性四组逐项打勾，并随机抽一处回一手来源核对 ⑤ 6 种委派模式 + 12 条反模式。配套 scripts/delegation_planner.py：纯标准库零依赖，喂一份任务清单（轮数/文件数/是否研究/是否批量/是否需拍板/是否不可逆/是否跨会话），直接输出「该派子代理 / 自己做 / 转定时任务」+ 并行分组建议 + 主代理必做清单。正文写成平台无关的作业纪律：**主代理只做四件事（拆解、派活、验收、对话），子代理只回收结论**，不依赖任何特定框架的工具名或字段名。附两张映射表——① 常见 Agent 平台的工具名对照（Hermes / Claude Code / Cursor / Codex / WorkBuddy …）；② 常见多智能体框架的**概念对应**（OpenAI Assistants 的 thread/run、LangGraph 的 node/subgraph 与并行分支、CrewAI 的 agent/task 等，只做概念对应，不写未经验证的 API 调用）。Hermes 的字段名/并发上限/后台语义另附一页实况（示例实现，其他平台可忽略）。触发词：子代理、委派、delegate、任务编排、多智能体、并行执行、上下文管理、主代理被占住、AI不回话、等太久、插话卡住、批量处理、长研究、fork-join、fan-out。
 author: 九品锦锂e
-category: automation
-tags: [子代理, 委派, 并行执行, 上下文管理, 任务编排, 多智能体, 效率, 平台无关]
-summary: "把「哪件事该派子代理、哪件自己做、哪件该转定时任务」变成可判定规则；附零依赖委派决策器 + 派活工单 + 验收清单。适用 Claude Code / Codex / Cursor / WorkBuddy / Hermes 等。"
+category: ai-agent
+tags:
+- 子代理
+- 委派
+- 并行执行
+- 上下文管理
+- 任务编排
+- 多智能体
+- 效率
+- 平台无关
+summary: 把「哪件事该派子代理、哪件自己做、哪件该转定时任务」变成可判定规则；附零依赖委派决策器 + 派活工单 + 验收清单。适用 Claude Code / Codex / Cursor / WorkBuddy / Hermes 等。
 license: MIT
+description_zh: AI 助手不是不够聪明，是被重活占住了：你让它整理 40 个文件，它一头扎进去十几分钟不抬头——你想问进度、想补需求、想改方向，只能干等。这套作业纪律解决的就是这件事：凡是预计要跑多轮的活（多文件/长研究/批量/长搜索），一律派给后台子代理并行执行，主代理只保留四个动作——拆解、派活、汇总、对话，永远保留随时回你话的能力。我们自己在多智能体团队里天天跑，踩过的 12 个坑全部写进正文：子代理自报成功却发现产出是空的、context 没写全导致跑偏返工、两个子代理并行写同一文件互相覆盖、把需要用户拍板的活派给问不了人的子代理、跨会话长任务错用子代理导致某天悄悄停掉……① 决策树四问判定轻重（一轮工具调用能做完吗/需要用户拍板吗/要活过本次会话吗/能拆成互不依赖的块吗）② 派活四要素（goal / context 必须自包含——子代理看不到你和用户的对话 / output_schema / 验收方式）③ 五步流程：拆解→派活→并行调度→验收→收口 ④ 验收清单：存在性/合规性/真实性/完整性四组逐项打勾，并随机抽一处回一手来源核对 ⑤ 6 种委派模式 + 12 条反模式。配套 scripts/delegation_planner.py：纯标准库零依赖，喂一份任务清单（轮数/文件数/是否研究/是否批量/是否需拍板/是否不可逆/是否跨会话），直接输出「该派子代理 / 自己做 / 转定时任务」+ 并行分组建议 + 主代理必做清单。正文写成平台无关的作业纪律：**主代理只做四件事（拆解、派活、验收、对话），子代理只回收结论**，不依赖任何特定框架的工具名或字段名。附两张映射表——① 常见 Agent 平台的工具名对照（Hermes / Claude Code / Cursor / Codex / WorkBuddy …）；② 常见多智能体框架的**概念对应**（OpenAI Assistants 的 thread/run、LangGraph 的 node/subgraph 与并行分支、CrewAI 的 agent/task 等，只做概念对应，不写未经验证的 API 调用）。Hermes 的字段名/并发上限/后台语义另附一页实况（示例实现，其他平台可忽略）。触发词：子代理、委派、delegate、任务编排、多智能体、并行执行、上下文管理、主代理被占住、AI不回话、等太久、插话卡住、批量处理、长研究、fork-join、fan-out。
+display_name_zh: AI助手老不回你话·重活全派子代理的作业纪律
+description_en: Use when you're unsure which tasks to delegate to subagents, which to handle yourself, and which to schedule as recurring jobs — turns that judgment call into clear rules, with a zero-dependency delegation decider, handoff tickets, and acceptance checklists. Works with Claude Code / Codex / Cursor / WorkBuddy / Hermes.
+display_name_en: Subagent-First Delegation Kit
+examples_zh:
+- 帮我判断一下，这个重构任务是该派子代理还是我自己做？
+- 我有一堆任务，哪些适合转成定时任务，哪些必须留在主线程？
+- 给我生成一份派活工单和验收清单，我要把这个功能交给子代理做。
+examples_en:
+- 'Help me decide: should this refactor go to a subagent or should I just do it myself?'
+- I've got a pile of tasks — which ones should become scheduled jobs and which need to stay on the main thread?
+- Generate a handoff ticket and acceptance checklist so I can delegate this feature to a subagent.
 ---
-
 # 子代理优先 · 主代理不下场
 
 > **主代理的注意力属于用户，不属于任务。**
 > 凡是预计要跑很多轮的活，一律派给子代理后台去做；主代理只负责拆解、派活、验收、收口，始终保留随时响应用户的能力。
 
+**职责边界（与平台无关，先记住这六条再往下看）**
+
+| 角色 | 只做这些 |
+|---|---|
+| 主代理 | ① 拆解（把一件活切成互不依赖的块）② 派活（把工单写全、一次派出）③ 验收（回读产出，不采信自报）④ 对话（随时应答、承接改向） |
+| 子代理 | ① 只干被派定的那一块 ② 只回报**结论 + 产物路径 + 关键证据** ③ 干不了就明说，不编造 |
+
+**工具名是外壳，纪律才是内核**：不同平台把「派子代理」叫 `delegate_task`、Task、subagent、worker、graph node……都不影响这套分工。
+
 很多 agent 用得别扭，根因不是模型不够强，而是**主代理被重活占住了**：用户发一句话，主代理埋头跑二十轮工具调用，中间既不能应答、也不能改向，用户只能干等。等它终于抬头，需求可能已经变了。
 
 本技能提供的是一套**作业纪律**——把"什么时候该派、怎么派、怎么验收"变成可判定的规则，而不是靠手感。纪律是平台无关的：任何支持子代理 / 后台任务的 AI Agent（Claude Code、Codex、Cursor、WorkBuddy、Hermes 以及其他同类工具）都适用，差别只在工具名——映射见本文档的「工具名对照表」一节。
 
-> **落到具体平台时的实况差异**：Hermes 的字段名、并发上限、后台语义与成本口径整理在 `references/hermes-runtime-reality.md`（**示例实现，其他平台可忽略**）。正文只讲纪律，不依赖那一页。
+> **落到具体平台时的实况差异**：Hermes 的字段名、并发上限、后台语义与成本口径整理在 `references/示例实现-hermes运行实况.md`（**示例实现，其他平台可忽略**）。正文只讲纪律，不依赖那一页。
 
 ---
 
@@ -378,7 +406,22 @@ B 需要 A 的产出，却被同时派出去。结果 B 只能自己猜 A 的结
 - Cursor / Codex / WorkBuddy 一列**只列技能目录**（这三个目录是各自的通用约定位置）。它们的具体工具名各版本可能变，**本技能不编造命令或字段名**——请按你平台的"子代理 / 任务 / 读文件 / 执行命令"对应工具自行映射。
 - 如果你的平台完全没有子代理能力：本纪律退化为两条——① 把重活拆成可中断的小步，每步之间让出对话；② 用平台的定时 / 常驻机制承接长任务。
 
-**示例实现（Hermes）**：字段名（`goal` / `context` / `output_schema` / `group`）、并发上限（`delegation.max_concurrent_children`）、后台语义（派完立即返回、禁止轮询、`list` / `steer` / `stop` 现场控制）、成本口径，全部整理在 `references/hermes-runtime-reality.md`。**其他平台按上表映射即可，不需要读那一页。**
+### 跨框架概念对应（只写概念，不写未经验证的 API）
+
+上面那张表是「同代工具」之间的工具名映射。如果你用的是**多智能体编排框架**（而不是一个带子代理的助手），抽象动作仍然一样，只是换成了框架自己的概念：
+
+| 抽象动作 | OpenAI Assistants 风格 | LangGraph 风格 | CrewAI 风格 |
+|---|---|---|---|
+| 一个执行单元 | 一次 run（挂在某个 thread 上） | 一个 node（或子 graph） | 一个 task |
+| 一次并行派出 | 并发发起多个 run | 从同一节点 fan-out 到多个分支，最后汇合 | 一组 task 交给多个 agent |
+| 工单（goal / context） | run 的 instructions + 输入 | node 的入参 state 与提示词 | task 的 description + expected_output |
+| 回收结论 | run 的输出 | 写回 state 的字段 | task 的 output |
+| 谁做验收 | 你自己在编排层回读产物 | 汇合节点里做校验再继续 | 编排层或后续 task 校验 |
+
+> **诚实边界**：这一表只做**概念对应**——框架的 API、类名、参数在各版本都会变，本技能不写没实测过的调用代码。
+> 拿它对照你手上框架的文档，把「拆解 → 派活 → 并行 → 验收」四步落到对应概念上即可；字段名以你框架当前文档为准。
+
+**示例实现（Hermes）**：字段名（`goal` / `context` / `output_schema` / `group`）、并发上限（`delegation.max_concurrent_children`）、后台语义（派完立即返回、禁止轮询、`list` / `steer` / `stop` 现场控制）、成本口径，全部整理在 `references/示例实现-hermes运行实况.md`。**其他平台按上表映射即可，不需要读那一页。**
 
 ---
 
@@ -386,12 +429,29 @@ B 需要 A 的产出，却被同时派出去。结果 B 只能自己猜 A 的结
 
 本技能包内的其他文件（各司其职）：
 
-- `scripts/delegation_planner.py` —— 零依赖的委派规划器：读任务清单 JSON，输出该不该派、并行还是串行分组、主代理必做清单。
+- `scripts/delegation_planner.py` —— 零依赖的委派规划器（Python 3.8+，只用标准库）：读任务清单 JSON，输出每个任务该派子代理 / 自己做 / 转后台，附并行分组建议与主代理必做清单。
+
+  跑起来（先看内置示例，不必先写输入）：
+
+  ```bash
+  python3 scripts/delegation_planner.py --demo            # 用内置示例任务，覆盖全部分支
+  python3 scripts/delegation_planner.py --task-file tasks.json --json   # 机读格式
+  ```
+
+  任务清单格式（每个任务这 7 个字段必填；顶层可以是任务数组，也可以是 `{"tasks": [...]}`）：
+
+  ```json
+  [{"name": "竞品资料检索与摘要", "est_tool_calls": 12, "files_touched": 2,
+    "is_research": true, "is_batch": false,
+    "needs_user_input": false, "irreversible": false, "cross_session": false}]
+  ```
+
+  不用脚本也完全能照本技能做事——决策树四问就是它的判定规则；脚本只是把判定自动化、避免你临时拍脑袋。
 - `templates/派活工单.md` —— 可直接复制的工单模板，四要素留空待填。
 - `templates/子代理验收清单.md` —— 逐项打勾的验收清单。
 - `references/委派模式库.md` —— 6 种委派模式 + 12 条反模式的适用场景与取舍。
 - `references/案例与致谢.md` —— 案例复盘与概念出处。
-- `references/hermes-runtime-reality.md` —— **示例实现（Hermes）**：真实字段名、并发上限、后台语义、成本口径（其他平台可忽略）。
+- `references/示例实现-hermes运行实况.md` —— **示例实现（Hermes）**：真实字段名、并发上限、后台语义、成本口径（其他平台可忽略）。
 - `使用说明_README.md` —— 快速上手。
 
 ---
