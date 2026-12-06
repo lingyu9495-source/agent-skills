@@ -21,7 +21,24 @@ OpenClaw / ClawHub, and other SKILL.md-compatible agents.
 
 → [进入 `agent-memory-kit/`](agent-memory-kit/) ｜ [下载 v1.3.0](https://github.com/lingyu9495-source/agent-skills/releases/tag/agent-memory-kit-v1.3.0) ｜ 云端交付与报价见 `docs/11`
 
-## Skills
+
+## 🔥 Pay-per-use Skills (按次付费 · 0.9/1.9 元一次)
+
+用一次付一次，支付宝官方收银，不用订阅不用买断——装上后对你的 AI 说「出完整报告」即可触发付款链接：
+
+| Skill | Price | What you get |
+|---|---|---|
+| **去AI味·量化改写** | ¥0.9/次 | Free scan + paid full diagnosis report |
+| **AI 员工体检** | ¥0.9/次 | Free 8-item checklist + paid scored report |
+| **四柱干支历法报告** | ¥1.9/次 | Paid archival report (pillars, solar terms, five-phase) |
+| **庙算决策研判** | ¥0.9/次 | Five-dimension decision report with risk matrix |
+| **权威信源调研简报** | ¥0.9/次 | Source-navigation brief (policy/finance/paper/bid) |
+| **证据目录与质证预判** | ¥0.9/次 | Court-ready evidence catalog + cross-exam preview |
+| **会计科目与勾稽自查** | ¥0.9/次 | COA cross-check + tie-out validation report |
+
+> Install from **[SkillHub](https://skillhub.cn)** (search the skill name), then ask your agent to run it. Payment opens automatically via Alipay official checkout (HTTP 402); the report is delivered after payment. SkillHub listing is the source of truth for pricing.
+
+## Free skills
 
 | Skill | What it does |
 |---|---|
