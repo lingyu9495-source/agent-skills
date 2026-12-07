@@ -42,6 +42,7 @@ OpenClaw / ClawHub, and other SKILL.md-compatible agents.
 
 | Skill | What it does |
 |---|---|
+| `auto-relay` | **自驱接力（免费版）** — Claude Code 长任务无人值守续航：把长任务拆里程碑写进交接单「下步：」断点，协议本体免费用；完整版（20 分钟巡检器自动派续单 + 一键装定时器）¥9.9 一次性买断见 SkillPay 商店搜「auto-relay」。Keywords: 长任务 / 无人值守 / 自动接力 / HANDOVER / 断点续跑 |
 | `agent-memory-kit` | One shared memory base for every agent on the machine: Doubao / WorkBuddy / Hermes / Claude Code all read and write the same store, so switching tools no longer resets memory. Zero-dependency (SQLite FTS5), team view, knowledge points, 18 pitfalls |
 | `feasibility-report-engine` | End-to-end feasibility-study report pipeline (China NDRC 2023 outline: government 11 chapters / enterprise 10 chapters) + linked financial model worksheets |
 | `feasibility-study-consultant` | Decides whether a project is worth doing: screening questions, red flags, go / no-go |
