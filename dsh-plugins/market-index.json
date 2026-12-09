@@ -60,7 +60,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/lingyu9495-source/agent-skills",
-            "commit": "0ab6ab529bcb3f36b027b7d2376d363d9afe69e3",
+            "commit": "9e4b38c16957f89a75a7ecb8bb3f684d5cde7e3f",
             "path": "dsh-plugins/dsh-plugin-bazi-paipan"
           },
           "engines": {
@@ -95,7 +95,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/lingyu9495-source/agent-skills",
-            "commit": "0ab6ab529bcb3f36b027b7d2376d363d9afe69e3",
+            "commit": "9e4b38c16957f89a75a7ecb8bb3f684d5cde7e3f",
             "path": "dsh-plugins/dsh-plugin-deai-universal"
           },
           "engines": {
