@@ -1,0 +1,13 @@
+# DeepSeek Harness (DSH) bundle patch for dsh-plugin-bazi-paipan.
+# package.json points `dsh.bundle.patch` here, so
+# `dsh plugin add github:lingyu9495-source/dsh-plugin-bazi-paipan`
+# registers the skill. The single `insert` row mounts a dedicated
+# @deepseek-ai/dsh-skill-filesystem provider whose only root is this package's
+# bundled `skills/` directory.
+- insert:
+    - id: dsh-plugin-bazi-paipan-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: dsh-plugin-bazi-paipan
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-plugin-bazi-paipan/package.json')), 'skills')
