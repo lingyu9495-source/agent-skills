@@ -18,10 +18,14 @@
 在 DeepSeek Harness 中：
 
 ```
-dsh plugin add github:lingyu9495-source/dsh-plugin-deai-universal
+dsh plugin add "github:lingyu9495-source/agent-skills#path=dsh-plugins/dsh-plugin-deai-universal"
 ```
 
-或在「插件 → 发现 → 添加索引源」中添加本包所在索引后搜索安装。
+或在「插件 → 发现 → 添加索引源」中添加下面这个索引，搜「去AI味」即可安装：
+
+```
+https://raw.githubusercontent.com/lingyu9495-source/agent-skills/main/dsh-plugins/market-index.json
+```
 
 ## 🗣️ 怎么用
 
