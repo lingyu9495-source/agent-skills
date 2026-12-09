@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-bazi-paipan",
+  "version": "1.0.0",
+  "description": "八字四柱排盘技能：按传统子平规则排年月日时四柱、十神、藏干、长生、纳音、五行与大运，白话解释并标古籍出处。免费、离线、零配置，文化资料整理口径。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skills",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "bazi",
+    "four-pillars",
+    "chinese-astrology",
+    "传统文化",
+    "国学文化",
+    "八字",
+    "四柱",
+    "排盘",
+    "命理",
+    "历法",
+    "文化科普"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingyu9495-source/dsh-plugin-bazi-paipan.git"
+  },
+  "author": "词元开物"
+}
