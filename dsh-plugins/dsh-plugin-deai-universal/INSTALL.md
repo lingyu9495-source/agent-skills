@@ -12,7 +12,7 @@ DONE WHEN: the agent recognizes the trigger words (去AI味/降AI率/润色 etc.
 
 1. **DSH (DeepSeek Harness) — preferred way**:
    ```
-   dsh plugin add github:lingyu9495-source/dsh-plugin-deai-universal
+   dsh plugin add "github:lingyu9495-source/agent-skills#path=dsh-plugins/dsh-plugin-deai-universal"
    ```
    That single command installs the bundle; the `skills/deai-universal/SKILL.md` registers automatically.
 
