@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-deai-universal",
+  "version": "1.4.0",
+  "description": "去AI味·全文体量化改写技能：自带离线特征扫描脚本（零依赖），先扫出 AI 高频词、句长节奏、比喻密度等指标，再按指标定点改写，改完再扫做前后对比。公众号/小红书/报告/小说/邮件通用。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skills",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deai",
+    "ai-detection",
+    "rewrite",
+    "writing",
+    "去AI味",
+    "降AI率",
+    "润色",
+    "改写",
+    "文案自然化",
+    "写作",
+    "内容创作"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingyu9495-source/dsh-plugin-deai-universal.git"
+  },
+  "author": "词元开物"
+}
