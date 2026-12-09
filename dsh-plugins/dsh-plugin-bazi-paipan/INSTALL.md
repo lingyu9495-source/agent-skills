@@ -12,7 +12,7 @@ DONE WHEN: the agent recognizes the trigger words (八字/四柱/排盘 etc.) an
 
 1. **DSH (DeepSeek Harness) — preferred way**:
    ```
-   dsh plugin add github:lingyu9495-source/dsh-plugin-bazi-paipan
+   dsh plugin add "github:lingyu9495-source/agent-skills#path=dsh-plugins/dsh-plugin-bazi-paipan"
    ```
    That single command installs the bundle; the `skills/bazi-paipan/SKILL.md` registers automatically.
 
