@@ -1,0 +1,1099 @@
+{
+  "_comment": "中文 AI 高频词/短语词表。level 越高越毒（★ 数量 = 严重度 1-5）。category 取值限：连接词/套话/情绪宣告/万能状语/比喻套路/宣传腔/模糊归因/过度修饰/省略腔/结构标记。regex=true 的条目按正则计数，term 仅作展示标签。",
+  "version": "1.0.0",
+  "stopwords_metaphor": [
+    "画像",
+    "如果",
+    "如何",
+    "比如",
+    "例如",
+    "假如",
+    "如若",
+    "何如",
+    "就算",
+    "好像",
+    "好比",
+    "诸如",
+    "譬如",
+    "想象",
+    "图像",
+    "影像",
+    "肖像",
+    "迹象",
+    "偶像",
+    "像素",
+    "像话",
+    "录像",
+    "头像",
+    "镜像",
+    "雕像",
+    "塑像",
+    "蜡像",
+    "遗像",
+    "像片",
+    "像样"
+  ],
+  "stopwords_metaphor_note": "前 13 个是最小固定剔除集（画像/如果/如何 等含「像/如/何」的字词，不剔除会把非比喻误判成比喻）。后 16 个是已知误报词（想象/图像/肖像 等同样含「像」）。注：『好像』『好比』同时出现在比喻词表和本剔除表内，按既定口径以剔除优先，即不计入比喻数——宁可漏计，不可误计。",
+  "terms": [
+    {
+      "term": "首先",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "其次",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "再次",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "然而",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "因此",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "此外",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "总之",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "综上所述",
+      "level": "★★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "总而言之",
+      "level": "★★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "值得注意的是",
+      "level": "★★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "值得一提的是",
+      "level": "★★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "值得关注的是",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "换句话说",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "换言之",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "简而言之",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "一言以蔽之",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "与此同时",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "不仅如此",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "更重要的是",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "由此可见",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "不难看出",
+      "level": "★★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "不难发现",
+      "level": "★★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "众所周知",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "事实上",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "恰恰相反",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "相比之下",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "与此相反",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "基于此",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "在此基础上",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "就目前来看",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "从长远来看",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "这样一来",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "归根结底",
+      "level": "★★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "进而",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "反观",
+      "level": "★★★",
+      "category": "连接词"
+    },
+    {
+      "term": "在当今社会",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "在这个快节奏的时代",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "在这个信息爆炸的时代",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "随着社会的不断发展",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "随着科技的不断进步",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "在数字化浪潮下",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "进入21世纪以来",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "让我们一起来",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "不容忽视",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "不言而喻",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "势在必行",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "刻不容缓",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "任重道远",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "至关重要",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "意义重大",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "具有重要的现实意义",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "起着至关重要的作用",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "摆在我们面前",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "值得深思",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "引发广泛关注",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "成为热议话题",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "成为人们关注的焦点",
+      "level": "★★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "提供了有力的支撑",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "描绘了美好的蓝图",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "谱写新的篇章",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "注入新的活力",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "迈出坚实的一步",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "奠定了坚实基础",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "开创美好的未来",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "令人惊叹",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "令人深思",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "令人着迷",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "令人振奋",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "令人感慨",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "令人印象深刻",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "震撼人心",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "发人深省",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "耐人寻味",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "让人不禁",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "不禁让人",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "无比震撼",
+      "level": "★★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "充满期待",
+      "level": "★★★",
+      "category": "情绪宣告"
+    },
+    {
+      "term": "在一定程度上",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "在某种程度上",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "在某种意义上",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "从某种意义上说",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "从某种意义上讲",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "从某种角度来说",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "毋庸置疑",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "毫无疑问",
+      "level": "★★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "显而易见",
+      "level": "★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "不可否认",
+      "level": "★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "诚然",
+      "level": "★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "就整体而言",
+      "level": "★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "总体而言",
+      "level": "★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "具体而言",
+      "level": "★★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "可以说",
+      "level": "★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "相对而言",
+      "level": "★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "通常而言",
+      "level": "★★★",
+      "category": "万能状语"
+    },
+    {
+      "term": "宛如一幅画卷",
+      "level": "★★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "犹如一颗明珠",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "仿佛一颗种子",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "如同雨后春笋",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "像一把钥匙",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "好比一盏明灯",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "是一座桥梁",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "是一把双刃剑",
+      "level": "★★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "如同打开了一扇窗",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "恰似一场春雨",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "仿佛一道光",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "宛如一场盛宴",
+      "level": "★★★★",
+      "category": "比喻套路"
+    },
+    {
+      "term": "赋能",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "全面赋能",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "有效赋能",
+      "level": "★★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "闭环",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "抓手",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "打法",
+      "level": "★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "心智",
+      "level": "★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "链路",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "颗粒度",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "拉通",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "顶层设计",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "全方位",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "多维度",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "深层次",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "高质量发展",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "深度融合",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "全面提升",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "持续发力",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "协同发力",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "多措并举",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "提质增效",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "纵深推进",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "引领潮流",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "打造新引擎",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "开创新局面",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "有研究表明",
+      "level": "★★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "大量研究表明",
+      "level": "★★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "有数据显示",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "调查显示",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "专家指出",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "业内人士认为",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "众多学者认为",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "有观点认为",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "普遍认为",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "据了解",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "据报道",
+      "level": "★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "相关资料显示",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "不少网友表示",
+      "level": "★★★★",
+      "category": "模糊归因"
+    },
+    {
+      "term": "极其重要",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "极为重要",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "十分关键",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "淋漓尽致",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "无与伦比",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "前所未有",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "必不可少",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "高度契合",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "深刻影响",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "精彩纷呈",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "丰富多彩",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "意义深远",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "卓有成效",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "全面深入",
+      "level": "★★★★",
+      "category": "过度修饰"
+    },
+    {
+      "term": "不得不说",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "需要指出的是",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "需要注意的是",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "值得思考的是",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "无可厚非",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "见仁见智",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "因人而异",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "具体情况具体分析",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "仍需进一步探索",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "尚需进一步研究",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "有待进一步研究",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "还有待观察",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "只是一个时间问题",
+      "level": "★★★★",
+      "category": "省略腔"
+    },
+    {
+      "term": "主要体现在",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "主要表现在",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "可以从以下几个方面",
+      "level": "★★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "分为以下几个方面",
+      "level": "★★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "如下所示",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "其一",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "其二",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "第一，",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "第二，",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "第三，",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "归纳起来",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "总的来说",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "核心要点",
+      "level": "★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "关键要素",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "三个层面",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "多个维度",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "表现为两个层面",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "一方面",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "另一方面",
+      "level": "★★★★",
+      "category": "结构标记"
+    },
+    {
+      "term": "不是A而是B",
+      "level": "★★★★★",
+      "category": "结构标记",
+      "regex": true,
+      "pattern": "不是[^。！？；\\n]{1,15}?而是"
+    },
+    {
+      "term": "与其A不如B",
+      "level": "★★★★",
+      "category": "结构标记",
+      "regex": true,
+      "pattern": "与其[^。！？；\\n]{1,15}?不如"
+    },
+    {
+      "term": "越A越B",
+      "level": "★★★★",
+      "category": "结构标记",
+      "regex": true,
+      "pattern": "越[^。！？；\\n]{1,10}?越"
+    },
+    {
+      "term": "既A又B",
+      "level": "★★★★",
+      "category": "结构标记",
+      "regex": true,
+      "pattern": "既[^。！？；\\n]{1,15}?又"
+    },
+    {
+      "term": "不仅A更是B",
+      "level": "★★★★",
+      "category": "结构标记",
+      "regex": true,
+      "pattern": "不仅[^。！？；\\n]{1,15}?(?:更是|而且还|也是)"
+    },
+    {
+      "term": "深入贯彻落实",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "坚持问题导向",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "推动高质量发展",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "提供有力支撑",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "可复制可推广",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "落地见效",
+      "level": "★★★★",
+      "category": "套话"
+    },
+    {
+      "term": "压实责任",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "狠抓落实",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "统筹推进",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "扎实推进",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "形成合力",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "营造良好氛围",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "强化责任担当",
+      "level": "★★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "持续优化",
+      "level": "★★★",
+      "category": "宣传腔"
+    },
+    {
+      "term": "服务大局",
+      "level": "★★★★",
+      "category": "宣传腔"
+    }
+  ]
+}
