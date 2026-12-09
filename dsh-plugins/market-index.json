@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "词元开物 DSH 插件市场",
+    "en": "Jinli DSH Plugin Market"
+  },
+  "description": {
+    "zh": "词元开物出品的 DeepSeek Harness 技能/插件：办公、文化、内容创作。安装即用，付费进阶服务可选。",
+    "en": "DSH skills & bundles from Jinli AI: office, culture, content creation."
+  },
+  "metadata": {
+    "categories": {
+      "life-service": {
+        "title": {
+          "zh": "文化生活",
+          "en": "Culture & Life"
+        }
+      },
+      "content-creation": {
+        "title": {
+          "zh": "内容创作",
+          "en": "Content"
+        }
+      }
+    },
+    "sortKeys": {
+      "downloads": {
+        "title": {
+          "zh": "下载量",
+          "en": "Downloads"
+        },
+        "order": "desc"
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-bazi-paipan",
+      "title": {
+        "zh": "八字四柱排盘",
+        "en": "Bazi Four Pillars"
+      },
+      "description": {
+        "zh": "传统子平规则排盘+十神藏干纳音大运，白话解释标古籍出处。免费/离线/零配置，文化资料整理口径。",
+        "en": "Traditional Four Pillars chart skill: ten gods, hidden stems, luck cycles, with classical citations. Free & offline."
+      },
+      "author": "词元开物",
+      "homepage": "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-bazi-paipan",
+      "repository": {
+        "url": "https://github.com/lingyu9495-source/agent-skills",
+        "directory": "dsh-plugins/dsh-plugin-bazi-paipan"
+      },
+      "dist-tags": {
+        "latest": "1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796828954,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lingyu9495-source/agent-skills",
+            "commit": "0ab6ab529bcb3f36b027b7d2376d363d9afe69e3",
+            "path": "dsh-plugins/dsh-plugin-bazi-paipan"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-deai-universal",
+      "title": {
+        "zh": "去AI味·全文体量化改写",
+        "en": "Universal AI-Trace Remover"
+      },
+      "description": {
+        "zh": "自带离线扫描脚本，按指标定点改写+前后对比。公众号/小红书/报告/小说通用。",
+        "en": "Quantified AI-trace scanner + targeted rewriting with before/after metrics. All genres."
+      },
+      "author": "词元开物",
+      "homepage": "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-deai-universal",
+      "repository": {
+        "url": "https://github.com/lingyu9495-source/agent-skills",
+        "directory": "dsh-plugins/dsh-plugin-deai-universal"
+      },
+      "dist-tags": {
+        "latest": "1.4.0"
+      },
+      "versions": [
+        {
+          "version": "1.4.0",
+          "publishTimestamp": 1796828954,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lingyu9495-source/agent-skills",
+            "commit": "0ab6ab529bcb3f36b027b7d2376d363d9afe69e3",
+            "path": "dsh-plugins/dsh-plugin-deai-universal"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ]
+    }
+  ]
+}
