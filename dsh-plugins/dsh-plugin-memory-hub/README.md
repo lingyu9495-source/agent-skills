@@ -1,4 +1,6 @@
-# dsh-plugin-memory-hub · AI 记忆中枢
+# dsh-plugin-memory-hub · AI 记忆中枢插件
+
+> **DSH 插件（Plugin），不是 skill**——装上就成为智能体的能力组件（可执行中枢 CLI + 技能挂载），不是一纸提示词。
 
 **所有智能体共用一份永久长期记忆。** 写一次，全员记起——换会话、换工具、换模型都不丢。
 
