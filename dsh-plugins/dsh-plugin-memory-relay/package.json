@@ -1,0 +1,40 @@
+{
+  "name": "dsh-plugin-memory-relay",
+  "version": "1.0.0",
+  "description": "AI 记忆接续：解决 DSH 新会话记不住上次干到哪。本地明文记忆库+交接快照+中文召回，30 秒接续上次任务。免费离线，云端同步走记忆底座。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skills",
+    "scripts",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "memory",
+    "context",
+    "continuity",
+    "handoff",
+    "记忆",
+    "上下文",
+    "会话接续",
+    "交接",
+    "跨会话",
+    "长期记忆"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingyu9495-source/agent-skills.git"
+  },
+  "author": "词元开物"
+}
