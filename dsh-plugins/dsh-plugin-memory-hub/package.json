@@ -1,0 +1,44 @@
+{
+  "name": "dsh-plugin-memory-hub",
+  "version": "1.0.0",
+  "description": "AI 记忆中枢：让用户所有智能体共用一份永久长期记忆。热层快照+温层事实+冷层归档，本地/自托管/云端中枢，多智能体共享同一库。9.9 买断。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skills",
+    "scripts",
+    "docs",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "memory-hub": "./scripts/hub.js"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "memory-hub",
+    "long-term-memory",
+    "multi-agent",
+    "shared-memory",
+    "memory",
+    "记忆中枢",
+    "长期记忆",
+    "多智能体",
+    "共享记忆",
+    "永久记忆"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingyu9495-source/agent-skills.git"
+  },
+  "author": "词元开物"
+}
