@@ -103,6 +103,20 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-plugin-memory-relay",
+      "displayName": "AI 记忆接续·新会话自动记起上次干到哪",
+      "description": "解决 DSH 新会话失忆：本地明文记忆库+交接快照+中文召回，30 秒接续上次任务",
+      "repo": "github:lingyu9495-source/agent-skills#path=dsh-plugins/dsh-plugin-memory-relay",
+      "version": "1.0.0",
+      "tags": [
+        "memory",
+        "记忆",
+        "context",
+        "handoff",
+        "跨会话"
+      ]
     }
   ]
 }
