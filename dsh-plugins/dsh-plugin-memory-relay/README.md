@@ -1,4 +1,6 @@
-# dsh-plugin-memory-relay · AI 记忆接续
+# dsh-plugin-memory-relay · AI 记忆接续插件
+
+> **DSH 插件（Plugin），不是 skill**——装上就成为智能体的能力组件（可执行记忆 CLI + 技能挂载），不是一纸提示词。
 
 **新会话自动记起上次干到哪。** 解决 DSH 跨会话失忆：本地明文记忆库 + 交接快照 + 中文整句召回。
 
