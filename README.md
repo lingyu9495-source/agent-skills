@@ -86,3 +86,9 @@ MIT
 - Tencent SkillHub: https://skillhub.cn (search "九品锦锂e")
 - ModelScope (Alibaba): https://modelscope.cn/profile/ly5419495
 - ClawHub: coming soon
+
+## 🛒 DSH 插件市场
+
+装 DSH 插件（记忆接续 / 记忆中枢等）→ 见 [dsh-plugins/README.md](./dsh-plugins/README.md)
+
+索引源：`https://raw.githubusercontent.com/lingyu9495-source/agent-skills/main/dsh-plugins/market-index.json`
