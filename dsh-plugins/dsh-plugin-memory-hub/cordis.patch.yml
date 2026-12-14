@@ -1,0 +1,9 @@
+# DeepSeek Harness (DSH) bundle patch for dsh-plugin-memory-hub.
+# Registers the bundled skills/ directory as a skill source.
+- insert:
+    - id: dsh-plugin-memory-hub-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: dsh-plugin-memory-hub
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-plugin-memory-hub/package.json')), 'skills')
