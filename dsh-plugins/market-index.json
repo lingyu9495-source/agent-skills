@@ -131,6 +131,93 @@
         "handoff",
         "跨会话"
       ]
+    },
+    {
+      "name": "dsh-plugin-ib-keyan",
+      "title": {
+        "zh": "投行级可研引擎",
+        "en": "IB Feasibility Study Engine"
+      },
+      "description": {
+        "zh": "发改委2023大纲（政府11章/企业10章）成稿+六表勾稽，叠加IC投资备忘录（估值三法/三情景/临界点/退出）。Word+Excel+IC一页纸。",
+        "en": "Feasibility study engine: NDRC 2023 outline compliance plus IC memo (DCF, comps, scenarios, exit). Word, Excel, one-pager."
+      },
+      "author": "词元开物",
+      "homepage": "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-ib-keyan",
+      "repository": {
+        "url": "https://github.com/lingyu9495-source/agent-skills",
+        "directory": "dsh-plugins/dsh-plugin-ib-keyan"
+      },
+      "dist-tags": {
+        "latest": "1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797357998,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lingyu9495-source/agent-skills",
+            "path": "dsh-plugins/dsh-plugin-ib-keyan"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ],
+      "keywords": [
+        "可研",
+        "可行性研究",
+        "立项",
+        "IC备忘录",
+        "估值",
+        "feasibility",
+        "investment-memo"
+      ],
+      "category": "professional"
+    },
+    {
+      "name": "dsh-plugin-bp-elite",
+      "title": {
+        "zh": "顶级BP全套",
+        "en": "Elite Business Plan Kit"
+      },
+      "description": {
+        "zh": "商业计划书全文（融资/贷款/内部三口径）+12页路演PPT一键出片+财务模型+数据室清单+投资人Q&A 60问。",
+        "en": "Full fundraising kit: business plan in 3 modes, 12-slide pitch deck generator, financial model, data room checklist, investor Q&A."
+      },
+      "author": "词元开物",
+      "homepage": "https://github.com/lingyu9495-source/agent-skills/tree/main/dsh-plugins/dsh-plugin-bp-elite",
+      "repository": {
+        "url": "https://github.com/lingyu9495-source/agent-skills",
+        "directory": "dsh-plugins/dsh-plugin-bp-elite"
+      },
+      "dist-tags": {
+        "latest": "1.0.0"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797357998,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lingyu9495-source/agent-skills",
+            "path": "dsh-plugins/dsh-plugin-bp-elite"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        }
+      ],
+      "keywords": [
+        "商业计划书",
+        "BP",
+        "融资",
+        "路演",
+        "pitchdeck",
+        "business-plan"
+      ],
+      "category": "professional"
     }
   ]
 }
