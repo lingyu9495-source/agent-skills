@@ -1,0 +1,9 @@
+# DeepSeek Harness (DSH) bundle patch for dsh-plugin-ib-keyan.
+# Registers the bundled skills/ directory as a skill source.
+- insert:
+    - id: dsh-plugin-ib-keyan-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: dsh-plugin-ib-keyan
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-plugin-ib-keyan/package.json')), 'skills')
