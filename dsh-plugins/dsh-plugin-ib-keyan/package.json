@@ -1,0 +1,43 @@
+{
+  "name": "dsh-plugin-ib-keyan",
+  "version": "1.0.0",
+  "description": "投行级可研引擎：发改委2023大纲（政府11章/企业10章）成稿+六表勾稽，叠加 IC 投资备忘录（估值三法/三情景/临界点/退出/四选一建议）。输入项目素材，输出 Word 可研+Excel 测算套表+IC 一页纸。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skills",
+    "README.md",
+    "INSTALL.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "可研报告",
+    "可行性研究",
+    "立项",
+    "投资决策",
+    "IC备忘录",
+    "发改委",
+    "财务测算",
+    "IRR",
+    "估值",
+    "投行",
+    "feasibility",
+    "report"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingyu9495-source/agent-skills.git"
+  },
+  "author": "词元开物"
+}
