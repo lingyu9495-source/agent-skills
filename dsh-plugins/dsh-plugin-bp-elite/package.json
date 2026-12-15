@@ -1,0 +1,41 @@
+{
+  "name": "dsh-plugin-bp-elite",
+  "version": "1.0.0",
+  "description": "顶级 BP 全套：商业计划书全文（融资/贷款/内部三口径）+12 页路演 PPT 模板可直接出片+财务模型指南+数据室清单+投资人 Q&A 弹药库 60+ 问。输入项目信息即出全套融资弹药。",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "skills",
+    "README.md",
+    "INSTALL.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "商业计划书",
+    "BP",
+    "融资",
+    "路演",
+    "pitchdeck",
+    "创业计划书",
+    "财务预测",
+    "数据室",
+    "投资人",
+    "business-plan"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lingyu9495-source/agent-skills.git"
+  },
+  "author": "词元开物"
+}
