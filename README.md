@@ -38,6 +38,27 @@ OpenClaw / ClawHub, and other SKILL.md-compatible agents.
 
 > Install from **[SkillHub](https://skillhub.cn)** (search the skill name), then ask your agent to run it. Payment opens automatically via Alipay official checkout (HTTP 402); the report is delivered after payment. SkillHub listing is the source of truth for pricing.
 
+## 💼 Buyout Skills · 专业文档双包（¥19.9 each）
+
+不只给模板，给一整条**从素材到决策稿**的流水线。
+
+| Skill | One-liner | You get |
+|---|---|---|
+| **投行级可研引擎** `dsh-plugin-ib-keyan` | 一份文件：政府过审 + 投委会过会 | Word 可研成稿（NDRC 2023 大纲 11/10 章）· Excel 六表+DCF· IC 一页纸（估值三法/敏感性/退出） |
+| **顶级BP全套** `dsh-plugin-bp-elite` | 一套弹药：不只是一份 BP | BP 三口径全文 · 12 页路演 PPT 一键出片 · 财务模型 · 数据室清单 · 投资人 Q&A 60+ |
+
+**为什么靠谱**
+- 可研：对齐发改投资规〔2023〕304号 + 六表勾稽；IC 判据门槛有出处（社会折现率 8%、PE IRR≥20%、MOIC≥2–2.5x）
+- BP：Sequoia/YC 叙事弧 + 投行数字纪律；**正文 = PPT = 财务模型三方口径一致**
+- 实测：9 脚本编译通过 · Excel/Word/PPT 均可一键生成
+
+```bash
+dsh plugin add "github:lingyu9495-source/agent-skills#path=dsh-plugins/dsh-plugin-ib-keyan"
+dsh plugin add "github:lingyu9495-source/agent-skills#path=dsh-plugins/dsh-plugin-bp-elite"
+```
+
+Buyout listing: SkillPay store (search the skill name). AI-assisted output — **not** investment or legal advice; you verify the data.
+
 ## Free skills
 
 | Skill | What it does |
