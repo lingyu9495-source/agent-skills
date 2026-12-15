@@ -1,0 +1,9 @@
+# DeepSeek Harness (DSH) bundle patch for dsh-plugin-bp-elite.
+# Registers the bundled skills/ directory as a skill source.
+- insert:
+    - id: dsh-plugin-bp-elite-skill
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: dsh-plugin-bp-elite
+        includeDefaultRoots: false
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-plugin-bp-elite/package.json')), 'skills')
