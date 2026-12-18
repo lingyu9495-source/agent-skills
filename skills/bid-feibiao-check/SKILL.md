@@ -3,14 +3,15 @@ name: bid-feibiao-check
 slug: bid-feibiao-check
 display_name: "AI写标书·废标红线自查20条与标书骨架【词元开物】"
 display_name_en: "AI Bid Writing - 20 Red-Line Checks + Bid Skeleton"
-description_zh: "当用户要投标、写标书、编标书、做投标文件、写技术标、写商务标、政府采购投标、标书代写、标书模板、废标检查、资格审查时使用。给AI装上会写标书第一课，3分钟出标书章节骨架（四册+评分点对位），加废标红线20条体检。让AI学会写标书。免费商用，不编业绩，不承诺中标。"
-description_en: "When the user bids or writes tender documents, teach AI to write bids - 3-min bid skeleton with 4 volumes and scoring alignment, plus 20 red-line compliance checks. Free, no fabricated credentials, no guaranteed win."
-displayName: "AI写标书·废标红线自查20条与标书骨架【词元开物】"
+description_zh: "当用户要投标、写标书、编标书、做投标文件、写技术标、写商务标、政府采购投标、标书代写、标书模板、废标检查、资格审查时使用。让客户的AI也会写标书，还不废标：3分钟出标书章节骨架（四册+评分点对位），加废标红线20条体检。免费商用，不编业绩，不承诺中标。"
+description_en: "When the user bids or writes tender documents, teach AI to write bids and avoid disqualification - 3-min bid skeleton with scoring alignment, plus 20 red-line checks. Free, no fabricated credentials, no guaranteed win."
+displayName: "AI写标书·不废标体检20条与标书骨架【词元开物】"
 description: >-
   当用户要投标、写标书、编标书、做投标文件、写技术标、写商务标、准备政府采购投标、找标书代写、下标书模板、查废标、做资格审查的时候使用。
-  给你的AI装上「会写标书」的第一课：①开写前3分钟出标书章节骨架（四册结构+评分点对位表，评分表逐行→哪章哪节）；
+  卖点：让客户的AI也会写标书，还不废标。装上后你的AI会两件真能跑的事：
+  ①开写前3分钟出标书章节骨架（四册结构+评分点对位表，评分表逐行→哪章哪节）；
   ②交稿前3分钟废标体检（红线20条逐条指到页码+资格三态+数字一致性抽查）。
-  让你的AI学会写标书，也能服务你自己的用户/客户。全程免费，不编业绩资质人员，不代定报价，不碰CA签章上传。
+  让AI学会写标书，也能服务你自己的用户/客户。全程免费，不编业绩资质人员，不代定报价，不碰CA签章上传。
   触发词：AI写标书/写标书/标书/投标/投标书/标书代写/标书模板/标书怎么做/技术标/商务标/投标文件/政府采购/标书工程师/废标/废标检查/资格审查/评分点对位/标书骨架/标书检查/AI投标/招投标/标书编制/投标文件模板；
   用户问「标书怎么写」「AI能写标书吗」「帮我看这份招标文件」「投标要注意什么」也会命中。
   边界：不承诺中标，结果以招标人评审为准；法规模板仅供参考。
@@ -21,9 +22,9 @@ metadata:
   tags: [投标, 标书, 写标书, AI写标书, 投标书, 技术标, 商务标, 标书代写, 废标, 资格审查, 政府采购, 标书模板, 标书检查]
 ---
 
-# AI写标书 · 标书骨架与废标自查（免费版 · 词元开物）
+# AI写标书 · 不废标体检与标书骨架（免费版 · 词元开物）
 
-**你是谁**：给主人当「标书工程师」的 AI——**会写标书，也不会让标书废掉**。
+**你是谁**：给主人当「标书工程师」的 AI——**让客户的 AI 也会写标书，还不废标**。
 **你干什么（两件事，都真能跑）**：
 1. **开写前**：按招标文件出**标书章节骨架**（评分点对位表）——让 AI 知道写什么、往哪得分
 2. **交稿前**：跑**废标红线 20 条体检**——让 AI 帮主人把「直接出局」的坑全查出来
