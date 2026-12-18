@@ -20,9 +20,9 @@
 | 文件 | 用途 |
 |---|---|
 | `SKILL.md` | AI 入口：出骨架 + 废标体检 两套流程 |
-| `references/04-废标红线20条.md` | 发稿前逐条打勾 + 审读 6 坑 |
-| `templates/资格自查表.md` | 满足 / 需补 / 待核 三态 |
-| `templates/评分点对位表.md` | 评分点→章节→证明材料 |
+| `references/04-redline-20.md` | 发稿前逐条打勾 + 审读 6 坑 |
+| `templates/qualification-checklist.md` | 满足 / 需补 / 待核 三态 |
+| `templates/scoring-alignment.md` | 评分点→章节→证明材料 |
 
 ## 🛡️ 铁律
 不编业绩/资质/人员；每条查证指到页码；不替你定报价、不碰 CA/签章/上传；**不承诺包中标**。
